@@ -24,3 +24,20 @@ Once authenticated you will get a response similar to
 ![Authentication Response](https://mediaklik.blob.core.windows.net/doc-images/authentication%20response.png)
 
 Note the token, this is used in subsequent calls to the API.
+
+# Available Surveys
+
+Only surveys which are within your organisation are available for export to get the list of the surveys you can use the exportablequestionnaires API call. 
+
+This doesn't have any parameters as it will retrieve all surveys which are available.
+
+You do need to set the bearer token (from the authentication response) in postman to validate the request, this is shown below.
+
+![Setting the bearer token](https://mediaklik.blob.core.windows.net/doc-images/setting%20the%20bearer%20token.PNG)
+
+Once set you can Send the request. 
+
+The response returns the questionnaires available to export
+
+![Available exports](https://mediaklik.blob.core.windows.net/doc-images/available%20qnrs.PNG)
+
