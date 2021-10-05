@@ -17,4 +17,10 @@ The login call accepts the encoded username and password as part of the request 
 
 
 
+![Authentication Request ](https://mediaklik.blob.core.windows.net/doc-images/authentication%20with%20usernameandpassword.png)
 
+Once authenticated you will get a response similar to 
+
+![Authentication Response](https://mediaklik.blob.core.windows.net/doc-images/authentication%20response.png)
+
+Note the token, this is used in subsequent calls to the API.
