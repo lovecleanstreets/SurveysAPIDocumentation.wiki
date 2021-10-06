@@ -109,4 +109,6 @@ Please note a questionnaireid or organisationId has to be supplied for the expor
 | 3 - CSV Iteration | Export the data as CSV each iteration is on its own row  |
 | 4 - Excel Iternation| Export the data as an Excel spreadsheet each iteration is on its own row |
 
+This is how is looks in postman.  
+
 ![Getting data through postman](https://mediaklik.blob.core.windows.net/doc-images/getting%20data.PNG)
