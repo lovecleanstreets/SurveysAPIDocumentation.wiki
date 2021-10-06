@@ -37,7 +37,76 @@ You do need to set the bearer token (from the authentication response) in postma
 
 Once set you can Send the request. 
 
-The response returns the questionnaires available to export
+The response returns the questionnaires available to export, it also returns information about data types available
 
 ![Available exports](https://mediaklik.blob.core.windows.net/doc-images/available%20qnrs.PNG)
 
+```JSON
+{
+    "statusCode": 200,
+    "data": {
+        "questionnaires": [
+            {
+                "id": "565394b9-1bb3-4e3c-8fdd-2d3ce353b1ed",
+                "description": " L,D,G,DF Sand Paper"
+            },
+            {
+                "id": "35038c5d-2a37-46dd-8434-c21494d8a186",
+                "description": "St Andres (L,D,G,F-P)"
+            },
+                     
+            {
+                "id": "5b83175b-bb94-43a7-a8c5-6b90634c346d",
+                "description": "Salford-DEFRA Bin Survey"
+            },
+            {
+                "id": "f16ae760-51d9-2dde-8db7-f24da009b01c",
+                "description": "Winton Bin Survey"
+            },
+            {
+                "id": "09601a28-e505-4f8c-85d0-41b8572ff45c",
+                "description": "Westriding Staining May 2019"
+            }
+        ],
+        "dataTypes": [
+            {
+                "description": "KBT All",
+                "organisationId": "bf4f834a-7be7-44a5-af66-4f74bd17d184",
+                "id": 6
+            }
+        ]
+    }
+}
+
+```
+### Returned Information
+
+For every data request we return a status, along with the data.  In this case questionnaires and dataTypes. 
+
+There are multiple questionnaire results returned with the id and description of the item.  The id will be used to retrieve the exported data. 
+
+We also return the dataTypes, which describes the types of data which can be exported, in the case above it is KBT All, id 6.  The organisationId is also return, this can be used when exports span multiple questionnaires. 
+
+# Exporting Data
+
+To export the data you need to use the exportdata API call.  You need to supply a number of parameters.
+
+| Parameter | Description |
+|--------------|-----------|
+| questionnaireId | The questionnaire id as returned by available questionnaires API call|
+| organisationId| The Organisation Id returned by the Exportable questionnaire API values - used in conjunction with combined surveys  |
+| exportType| 1 - csv, 2 - Excel,3 - CSVIteration , 4 - ExcelIteration  |
+| dataTypeId| The questionnaire Id returned by the Exportable questionnaire API values  |
+| startDate| Start Date in format DD/MM/YYYY |
+| finishDate| Finish Date in format DD/MM/YYYY |
+
+Please note a questionnaireid or organisationId has to be supplied for the export to execute successfully. 
+
+| Export Type | Description |
+|--------------|-----------|
+| 1 - CSV | Export the data as CSV each iteration is on its own row |
+| 2 - Excel | Export the data as an Excel spreadsheet each iteration is on its own row |
+| 3 - CSV Iteration | Export the data as CSV each iteration is on its own row  |
+| 4 - Excel Iternation| Export the data as an Excel spreadsheet each iteration is on its own row |
+
+![Getting data through postman](https://mediaklik.blob.core.windows.net/doc-images/getting%20data.PNG)
