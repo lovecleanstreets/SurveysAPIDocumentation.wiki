@@ -39,7 +39,7 @@ Once set you can Send the request.
 
 The response returns the questionnaires available to export, it also returns information about data types available
 
-![Available exports](https://mediaklik.blob.core.windows.net/doc-images/available%20qnrs.PNG)
+![Available exports](https://mediaklik.blob.core.windows.net/doc-images/available%20qnrs.png)
 
 ```JSON
 {
