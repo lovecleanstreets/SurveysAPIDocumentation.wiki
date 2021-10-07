@@ -2,13 +2,12 @@
 
 This will guide you through the process of getting started with the API, with examples using postman. 
 
-## Use Cases for the API
 
 ## Authentication
 
 You will be provided with authentication credentials for the API for both test and live systems.  If you don't have this information please contact support.   The authentication uses JWT, we will dig further into this later.
 
-### Who can use the API?
+
 
 ## API Calls Available
 
