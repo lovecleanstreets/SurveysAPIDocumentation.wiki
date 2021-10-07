@@ -57,7 +57,7 @@ The response returns the questionnaires available to export, it also returns inf
                      
             {
                 "id": "5b83175b-bb94-43a7-a8c5-6b90634c346d",
-                "description": "Salford-DEFRA Bin Survey"
+                "description": "Salford Bin Survey"
             },
             {
                 "id": "f16ae760-51d9-2dde-8db7-f24da009b01c",
@@ -70,8 +70,8 @@ The response returns the questionnaires available to export, it also returns inf
         ],
         "dataTypes": [
             {
-                "description": "KBT All",
-                "organisationId": "bf4f834a-7be7-44a5-af66-4f74bd17d184",
+                "description": "All",
+                "organisationId": "bf5f834a-7be7-44a5-af66-5f73bd17d184",
                 "id": 6
             }
         ]
