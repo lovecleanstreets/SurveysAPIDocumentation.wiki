@@ -113,8 +113,6 @@ This is how is looks in postman.
 
 ![Getting data through postman](https://mediaklik.blob.core.windows.net/doc-images/getting%20data.PNG)
 
-When executed in postman you will get something similar to the screen shot below, please note we have removed some of the data to protect the innocent.
-
-![Export Result](https://mediaklik.blob.core.windows.net/doc-images/response.PNG)
+When executed in postman you will get all the data for that request.
 
 When this is executed the relevant file is downloaded.  Please note that when downloading using the excel option the file will not look correct. 
