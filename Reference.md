@@ -137,6 +137,6 @@ curl --location --request GET 'https://bbits-surveys-development.azurewebsites.n
 
 ### Response
 ```
-We would run out of internet if we posted the reponse ;)
+We would run out of internet if we posted the response ;)
 
 ```
