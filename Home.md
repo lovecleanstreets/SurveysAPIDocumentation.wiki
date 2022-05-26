@@ -7,6 +7,8 @@ This will guide you through the process of getting started with the API, with ex
 
 You will be provided with authentication credentials for the API for the live systems.  If you don't have this information please contact support.   The authentication uses JWT bearer tokens.
 
+The live URL is https://www.bbitssurveys.com/api
+
 
 
 ## API Calls Available
